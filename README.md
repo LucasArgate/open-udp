@@ -44,6 +44,7 @@ Toda a especificação está em [`manifest/`](./manifest/):
 - [Abstract](./manifest/ABSTRACT.en.md) — Founding manifesto (EN)
 - [Visão: agente pessoal do entregador](./manifest/VISAO_AGENTE_PESSOAL_ENTREGADOR.md) — Motoboy, Mobolt (o novo OpenClaw), WebMCP, necessidades vitais e tendência agêntica
 - [Executive Summary](./manifest/EXECUTIVE_SUMMARY.md) — Operational resilience & legal de-risking (CEOs)
+- [Evidências e Alinhamento Institucional](./evidencias/README.md) — Referências externas e alinhamento de Estado (EV-001 G20 Miami 2026)
 
 ### Especificações técnicas
 
