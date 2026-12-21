@@ -130,6 +130,8 @@ All specification is in [`manifest/`](./manifest/):
 - [Messages](./manifest/messages.md)
 - [Security](./manifest/security.md)
 - [Extensions](./manifest/extensions.md)
+- [Article on ActionDev Blog: Open UDP — protocolo aberto para logística Last Mile](https://actiondev.com.br/blog/open-udp-protocolo-aberto-logistica-last-mile)
+- [ActionDev Blog](https://actiondev.com.br/blog)
 
 ## 📄 License
 
